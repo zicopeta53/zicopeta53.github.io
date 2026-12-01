@@ -1,8 +1,9 @@
 # Gesetz zum Umgang mit Konsumcannabis (KCanG)
 
-Quelle: https://www.gesetze-im-internet.de/kcang/ (Archivkopie vom 2026-02-19, https://web.archive.org/web/20260219093127id_/https://www.gesetze-im-internet.de/kcang/xml.zip)  
-Abgerufen: 2026-09-27
+Quelle: https://www.gesetze-im-internet.de/kcang/ (Archivkopie vom 2026-11-19, https://web.archive.org/web/20261119135419id_/https://www.gesetze-im-internet.de/kcang/xml.zip)  
+Abgerufen: 2026-12-01
 - Stand: Geändert durch Art. 1 G v. 20.6.2024 I Nr. 207
+- Stand: Änderung durch Art. 12 Abs. 2 G v. 22.10.2026 I Nr. 318 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ### Kapitel 1 – Allgemeine Vorschriften
 
@@ -81,7 +82,7 @@ Im Sinne dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvero
 
 (5) Vom Verbot nach den Absätzen 1 und 2 Satz 1 ausgenommen ist der Umgang mit Cannabis durch Bundes- oder Landesbehörden für den Bereich ihrer dienstlichen Tätigkeit sowie durch die von ihnen mit der Untersuchung von Cannabis beauftragten Behörden.
 
-(6) Die Zollbehörden können im Rahmen der Wahrnehmung ihrer Aufgaben nach § 1 Absatz 3 des Zollverwaltungsgesetzes Waren, bei denen Grund zu der Annahme besteht, dass es sich um Cannabis handelt, das entgegen Absatz 1 in den, aus dem oder durch den Geltungsbereich dieses Gesetzes verbracht worden ist oder verbracht werden soll, sicherstellen. Die §§ 48 bis 50 des Bundespolizeigesetzes gelten entsprechend. Kosten, die den Zollbehörden durch die Sicherstellung und Verwahrung entstehen, sind vom Verantwortlichen zu tragen; die §§ 17 und 18 des Bundespolizeigesetzes gelten entsprechend. Mehrere Verantwortliche haften als Gesamtschuldner. Die Kosten können im Verwaltungsvollstreckungsverfahren beigetrieben werden.
+(6) Die Zollbehörden können im Rahmen der Wahrnehmung ihrer Aufgaben nach § 1 Absatz 3 des Zollverwaltungsgesetzes Waren, bei denen Grund zu der Annahme besteht, dass es sich um Cannabis handelt, das entgegen Absatz 1 in den, aus dem oder durch den Geltungsbereich dieses Gesetzes verbracht worden ist oder verbracht werden soll, sicherstellen. Die §§ 71, 73 Absatz 1 und § 74 Absatz 1 des Bundespolizeigesetzes gelten entsprechend. Kosten, die den Zollbehörden durch die Sicherstellung und Verwahrung entstehen, sind vom Verantwortlichen zu tragen; die §§ 18 und 19 des Bundespolizeigesetzes gelten entsprechend. Mehrere Verantwortliche haften als Gesamtschuldner. Die Kosten können im Verwaltungsvollstreckungsverfahren beigetrieben werden.
 
 ## § 3 Erlaubter Besitz von Cannabis
 

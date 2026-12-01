@@ -1,16 +1,10 @@
 # Strafprozeßordnung (StPO)
 
-Quelle: https://www.gesetze-im-internet.de/stpo/ (Archivkopie vom 2026-03-10, https://web.archive.org/web/20260310150906id_/https://www.gesetze-im-internet.de/stpo/xml.zip)  
-Abgerufen: 2026-09-27
+Quelle: https://www.gesetze-im-internet.de/stpo/ (Archivkopie vom 2026-11-19, https://web.archive.org/web/20261119141043id_/https://www.gesetze-im-internet.de/stpo/xml.zip)  
+Abgerufen: 2026-12-01
 - Stand: Neugefasst durch Bek. v. 7.4.1987 I 1074, 1319;
-- Stand: zuletzt geändert durch Art. 1 G v. 8.12.2025 I Nr. 319
-- Stand: Mittelbare Änderung durch Art. 37 G v. 8.12.2025 I Nr. 319 ist berücksichtigt
-- Stand: Änderung durch Art. 7 G v. 22.12.2025 I Nr. 349 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- Stand: Änderung durch Art. 2 G v. 22.12.2025 I Nr. 369 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- Stand: Änderung durch Art. 5 G v. 9.1.2026 I Nr. 3 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- Stand: Änderung durch Art. 4 G v. 11.1.2026 I Nr. 6 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- Stand: Änderung durch Art. 3 G v. 11.1.2026 I Nr. 9 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- Stand: Änderung durch Art. 4 G v. 23.2.2026 I Nr. 46 ist berücksichtigt
+- Stand: zuletzt geändert durch Art. 15 Abs. 16 G v. 3.7.2026 I Nr. 199
+- Stand: Änderung durch Art. 4 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - Stand: Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ### Erstes Buch – Allgemeine Vorschriften
@@ -1015,7 +1009,7 @@ Zur Aufklärung einer Straftat oder zur Ermittlung des Aufenthaltsortes einer Pe
 
 (2) Schwere Straftaten im Sinne des Absatzes 1 Nr. 1 sind:
 - 1. aus dem Strafgesetzbuch:
-  - a) Straftaten des Friedensverrats, des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 80a bis 82, 84 bis 86, 87 bis 89a, 89c Absatz 1 bis 4, 94 bis 100a,
+  - a) Straftaten des Friedensverrats, des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 80a bis 82, 84 bis 86, 87 bis 89a, 89c Absatz 1 bis 4 und 8, 94 bis 100a,
   - b) Bestechlichkeit und Bestechung von Mandatsträgern nach § 108e,
   - c) Straftaten gegen die Landesverteidigung nach den §§ 109d bis 109h,
   - d) Straftaten gegen die öffentliche Ordnung nach § 127 Absatz 3 und 4 sowie den §§ 129 bis 130,
@@ -1085,7 +1079,9 @@ Straftaten nach § 40 Absatz 3a,
 - 11. aus dem Waffengesetz:
   - a) Straftaten nach § 51 Abs. 1 bis 3,
   - b) Straftaten nach § 52 Abs. 1 Nr. 1 und 2 Buchstabe c und d sowie Absatz 5 und 6,
-- 12. aus dem Schwarzarbeitsbekämpfungsgesetz: Straftaten nach § 9.
+- 12. aus dem Schwarzarbeitsbekämpfungsgesetz:
+
+Straftaten nach § 9.
 
 (3) Die Anordnung darf sich nur gegen den Beschuldigten oder gegen Personen richten, von denen auf Grund bestimmter Tatsachen anzunehmen ist, dass sie für den Beschuldigten bestimmte oder von ihm herrührende Mitteilungen entgegennehmen oder weitergeben oder dass der Beschuldigte ihren Anschluss oder ihr informationstechnisches System benutzt.
 
@@ -1113,7 +1109,7 @@ Straftaten nach § 40 Absatz 3a,
 
 (2) Besonders schwere Straftaten im Sinne des Absatzes 1 Nummer 1 sind:
 - 1. aus dem Strafgesetzbuch:
-  - a) Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a, 89c Absatz 1 bis 4, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 Absatz 2 und den §§ 100, 100a Absatz 4,
+  - a) Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a Absatz 1 bis 7, § 89c Absatz 1 sowie Absatz 3 und 4, wenn es sich um eine Tat nach Absatz 1 handelt, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 und den §§ 100, 100a Absatz 4,
   - b) Betreiben krimineller Handelsplattformen im Internet in den Fällen des § 127 Absatz 3 und 4, sofern der Zweck der Handelsplattform im Internet darauf ausgerichtet ist, in den Buchstaben a und c bis o sowie in den Nummern 2 bis 10 genannte besonders schwere Straftaten zu ermöglichen oder zu fördern,
   - c) Bildung krimineller Vereinigungen nach § 129 Absatz 1 in Verbindung mit Absatz 5 Satz 3 und Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5 Satz 1 erste Alternative, jeweils auch in Verbindung mit § 129b Absatz 1,
   - d) Geld- und Wertzeichenfälschung nach den §§ 146 und 151, jeweils auch in Verbindung mit § 152, sowie nach § 152a Absatz 3 und § 152b Absatz 1 bis 4,
@@ -1231,7 +1227,7 @@ Straftaten nach § 40 Absatz 3a,
 
 (2) Begründen bestimmte Tatsachen den Verdacht, dass jemand als Täter oder Teilnehmer eine der in Satz 2 bezeichneten besonders schweren Straftaten begangen hat oder in Fällen, in denen der Versuch strafbar ist, eine solche Straftat zu begehen versucht hat, und wiegt die Tat auch im Einzelfall besonders schwer, dürfen die nach § 176 des Telekommunikationsgesetzes gespeicherten Verkehrsdaten erhoben werden, soweit die Erforschung des Sachverhalts oder die Ermittlung des Aufenthaltsortes des Beschuldigten auf andere Weise wesentlich erschwert oder aussichtslos wäre und die Erhebung der Daten in einem angemessenen Verhältnis zur Bedeutung der Sache steht. Besonders schwere Straftaten im Sinne des Satzes 1 sind:
 - 1. aus dem Strafgesetzbuch:
-  - a) Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 Absatz 2 und den §§ 100, 100a Absatz 4,
+  - a) Straftaten des Hochverrats und der Gefährdung des demokratischen Rechtsstaates sowie des Landesverrats und der Gefährdung der äußeren Sicherheit nach den §§ 81, 82, 89a, nach den §§ 94, 95 Absatz 3 und § 96 Absatz 1, jeweils auch in Verbindung mit § 97b, sowie nach den §§ 97a, 98 Absatz 1 Satz 2, § 99 Absatz 1 und den §§ 100, 100a Absatz 4,
   - b) besonders schwerer Fall des Landfriedensbruchs nach § 125a sowie Betreiben krimineller Handelsplattformen im Internet in den Fällen des § 127 Absatz 3 und 4,
   - c) Bildung krimineller Vereinigungen nach § 129 Absatz 1 in Verbindung mit Absatz 5 Satz 3 sowie Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5 Satz 1 erste Alternative, jeweils auch in Verbindung mit § 129b Absatz 1,
   - d) Straftaten gegen die sexuelle Selbstbestimmung in den Fällen der §§ 176, 176c, 176d und, unter den in § 177 Absatz 6 Satz 2 Nummer 2 genannten Voraussetzungen, des § 177,
@@ -1452,7 +1448,7 @@ Bei dem, welcher als Täter oder Teilnehmer einer Straftat oder der Datenhehlere
 
 ## § 103 Durchsuchung bei anderen Personen
 
-(1) Bei anderen Personen sind Durchsuchungen nur zur Ergreifung des Beschuldigten oder zur Verfolgung von Spuren einer Straftat oder zur Beschlagnahme bestimmter Gegenstände und nur dann zulässig, wenn Tatsachen vorliegen, aus denen zu schließen ist, daß die gesuchte Person, Spur oder Sache sich in den zu durchsuchenden Räumen befindet. Zum Zwecke der Ergreifung eines Beschuldigten, der dringend verdächtig ist, eine Straftat nach § 89a oder § 89c Absatz 1 bis 4 des Strafgesetzbuchs oder nach § 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches oder eine der in dieser Vorschrift bezeichneten Straftaten begangen zu haben, ist eine Durchsuchung von Wohnungen und anderen Räumen auch zulässig, wenn diese sich in einem Gebäude befinden, von dem auf Grund von Tatsachen anzunehmen ist, daß sich der Beschuldigte in ihm aufhält.
+(1) Bei anderen Personen sind Durchsuchungen nur zur Ergreifung des Beschuldigten oder zur Verfolgung von Spuren einer Straftat oder zur Beschlagnahme bestimmter Gegenstände und nur dann zulässig, wenn Tatsachen vorliegen, aus denen zu schließen ist, daß die gesuchte Person, Spur oder Sache sich in den zu durchsuchenden Räumen befindet. Zum Zwecke der Ergreifung eines Beschuldigten, der dringend verdächtig ist, eine Straftat nach § 89a oder § 89c Absatz 1 bis 4 und 8 des Strafgesetzbuchs oder nach § 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches oder eine der in dieser Vorschrift bezeichneten Straftaten begangen zu haben, ist eine Durchsuchung von Wohnungen und anderen Räumen auch zulässig, wenn diese sich in einem Gebäude befinden, von dem auf Grund von Tatsachen anzunehmen ist, daß sich der Beschuldigte in ihm aufhält.
 
 (2) Die Beschränkungen des Absatzes 1 Satz 1 gelten nicht für Räume, in denen der Beschuldigte ergriffen worden ist oder die er während der Verfolgung betreten hat.
 
@@ -1540,7 +1536,7 @@ Einsätze, bei denen entsprechend § 176e Absatz 5 oder § 184b Absatz 6 des Str
 
 ## § 111 Errichtung von Kontrollstellen an öffentlich zugänglichen Orten
 
-(1) Begründen bestimmte Tatsachen den Verdacht, daß eine Straftat nach § 89a oder § 89c Absatz 1 bis 4 des Strafgesetzbuchs oder nach § 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches, eine der in dieser Vorschrift bezeichneten Straftaten oder eine Straftat nach § 250 Abs. 1 Nr. 1 des Strafgesetzbuches begangen worden ist, so können auf öffentlichen Straßen und Plätzen und an anderen öffentlich zugänglichen Orten Kontrollstellen eingerichtet werden, wenn Tatsachen die Annahme rechtfertigen, daß diese Maßnahme zur Ergreifung des Täters oder zur Sicherstellung von Beweismitteln führen kann, die der Aufklärung der Straftat dienen können. An einer Kontrollstelle ist jedermann verpflichtet, seine Identität feststellen und sich sowie mitgeführte Sachen durchsuchen zu lassen.
+(1) Begründen bestimmte Tatsachen den Verdacht, daß eine Straftat nach § 89a oder § 89c Absatz 1 bis 4 und 8 des Strafgesetzbuchs oder nach § 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches, eine der in dieser Vorschrift bezeichneten Straftaten oder eine Straftat nach § 250 Abs. 1 Nr. 1 des Strafgesetzbuches begangen worden ist, so können auf öffentlichen Straßen und Plätzen und an anderen öffentlich zugänglichen Orten Kontrollstellen eingerichtet werden, wenn Tatsachen die Annahme rechtfertigen, daß diese Maßnahme zur Ergreifung des Täters oder zur Sicherstellung von Beweismitteln führen kann, die der Aufklärung der Straftat dienen können. An einer Kontrollstelle ist jedermann verpflichtet, seine Identität feststellen und sich sowie mitgeführte Sachen durchsuchen zu lassen.
 
 (2) Die Anordnung, eine Kontrollstelle einzurichten, trifft der Richter; die Staatsanwaltschaft und ihre Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) sind hierzu befugt, wenn Gefahr im Verzug ist.
 
@@ -1554,11 +1550,11 @@ Einsätze, bei denen entsprechend § 176e Absatz 5 oder § 184b Absatz 6 des Str
 
 (3) Die vorläufige Entziehung der Fahrerlaubnis wirkt zugleich als Anordnung oder Bestätigung der Beschlagnahme des von einer deutschen Behörde ausgestellten Führerscheins. Dies gilt auch, wenn der Führerschein von einer Behörde eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ausgestellt worden ist, sofern der Inhaber seinen ordentlichen Wohnsitz im Inland hat.
 
-(4) Ist ein Führerschein beschlagnahmt, weil er nach § 69 Abs. 3 Satz 2 des Strafgesetzbuches eingezogen werden kann, und bedarf es einer richterlichen Entscheidung über die Beschlagnahme, so tritt an deren Stelle die Entscheidung über die vorläufige Entziehung der Fahrerlaubnis.
+(4) Ist ein Führerschein beschlagnahmt, weil er nach § 69 Absatz 3 Satz 2 oder nach § 69b Absatz 2 Satz 1 des Strafgesetzbuches eingezogen werden kann, und bedarf es einer richterlichen Entscheidung über die Beschlagnahme, so tritt an deren Stelle die Entscheidung über die vorläufige Entziehung der Fahrerlaubnis.
 
-(5) Ein Führerschein, der in Verwahrung genommen, sichergestellt oder beschlagnahmt ist, weil er nach § 69 Abs. 3 Satz 2 des Strafgesetzbuches eingezogen werden kann, ist dem Beschuldigten zurückzugeben, wenn der Richter die vorläufige Entziehung der Fahrerlaubnis wegen Fehlens der in Absatz 1 bezeichneten Voraussetzungen ablehnt, wenn er sie aufhebt oder wenn das Gericht im Urteil die Fahrerlaubnis nicht entzieht. Wird jedoch im Urteil ein Fahrverbot nach § 44 des Strafgesetzbuches verhängt, so kann die Rückgabe des Führerscheins aufgeschoben werden, wenn der Beschuldigte nicht widerspricht.
+(5) Ein Führerschein, der in Verwahrung genommen, sichergestellt oder beschlagnahmt ist, weil er nach § 69 Absatz 3 Satz 2 oder nach § 69b Absatz 2 Satz 1 des Strafgesetzbuches eingezogen werden kann, ist dem Beschuldigten zurückzugeben, wenn der Richter die vorläufige Entziehung der Fahrerlaubnis wegen Fehlens der in Absatz 1 bezeichneten Voraussetzungen ablehnt, wenn er sie aufhebt oder wenn das Gericht im Urteil die Fahrerlaubnis nicht entzieht. Wird jedoch im Urteil ein Fahrverbot nach § 44 des Strafgesetzbuches verhängt, so kann die Rückgabe des Führerscheins aufgeschoben werden, wenn der Beschuldigte nicht widerspricht.
 
-(6) In anderen als in Absatz 3 Satz 2 genannten ausländischen Führerscheinen ist die vorläufige Entziehung der Fahrerlaubnis zu vermerken. Bis zur Eintragung dieses Vermerkes kann der Führerschein beschlagnahmt werden (§ 94 Abs. 3, § 98).
+(6) In ausländischen Führerscheinen, die weder von einem Mitgliedstaat der Europäischen Union noch von einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurden, ist die vorläufige Entziehung der Fahrerlaubnis zu vermerken. Bis zur Eintragung dieses Vermerkes kann der Führerschein beschlagnahmt werden (§ 94 Abs. 3, § 98).
 
 ## § 111b Beschlagnahme zur Sicherung der Einziehung oder Unbrauchbarmachung
 
@@ -1676,15 +1672,15 @@ Einsätze, bei denen entsprechend § 176e Absatz 5 oder § 184b Absatz 6 des Str
 
 ## § 111p Notveräußerung
 
-(1) Ein Gegenstand, der nach § 111c beschlagnahmt oder nach § 111f gepfändet worden ist, kann veräußert werden, wenn sein Verderb oder ein erheblicher Wertverlust droht oder seine Aufbewahrung, Pflege oder Erhaltung mit erheblichen Kosten oder Schwierigkeiten verbunden ist (Notveräußerung). Der Erlös tritt an die Stelle des veräußerten Gegenstandes.
+(1) Ein Gegenstand, bei dem die Beschlagnahme nach § 111c oder der Vermögensarrest nach § 111f vollzogen worden ist, kann veräußert werden, wenn sein Verderb oder ein erheblicher Wertverlust droht oder seine Aufbewahrung, Pflege oder Erhaltung mit erheblichen Kosten oder Schwierigkeiten verbunden ist (Notveräußerung). Der Erlös tritt an die Stelle des veräußerten Gegenstandes.
 
-(2) Die Notveräußerung wird durch die Staatsanwaltschaft angeordnet. Ihren Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) steht diese Befugnis zu, wenn der Gegenstand zu verderben droht, bevor die Entscheidung der Staatsanwaltschaft herbeigeführt werden kann.
+(2) Die Notveräußerung wird von Amts wegen oder auf Antrag des Betroffenen durch die Staatsanwaltschaft angeordnet. Ihren Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) steht diese Befugnis zu, wenn der Gegenstand zu verderben droht, bevor die Entscheidung der Staatsanwaltschaft herbeigeführt werden kann. Die Notveräußerung eines Grundstücks oder eines Rechts, das den Vorschriften über die Zwangsvollstreckung in das unbewegliche Vermögen unterliegt, wird durch das nach § 162 zuständige Gericht angeordnet.
 
-(3) Die von der Beschlagnahme oder Pfändung Betroffenen sollen vor der Anordnung gehört werden. Die Anordnung sowie Zeit und Ort der Veräußerung sind ihnen, soweit dies ausführbar erscheint, mitzuteilen.
+(3) Die von der Beschlagnahme oder dem Vermögensarrest Betroffenen sollen vor der Anordnung gehört werden, es sei denn, sie haben die Notveräußerung beantragt. Die Anordnung sowie Zeit und Ort der Veräußerung sind ihnen, soweit dies ausführbar erscheint, mitzuteilen.
 
-(4) Die Durchführung der Notveräußerung obliegt der Staatsanwaltschaft. Die Staatsanwaltschaft kann damit auch ihre Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) beauftragen. Für die Notveräußerung gelten im Übrigen die Vorschriften der Zivilprozessordnung über die Verwertung von Gegenständen sinngemäß.
+(4) Die Durchführung der Notveräußerung obliegt der Staatsanwaltschaft. Die Staatsanwaltschaft kann damit auch ihre Ermittlungspersonen (§ 152 des Gerichtsverfassungsgesetzes) beauftragen. Die Durchführung der nach Absatz 2 Satz 3 angeordneten Notveräußerung beantragt die Staatsanwaltschaft bei dem zuständigen Amtsgericht. Die Anordnung des Gerichts nach Absatz 2 Satz 3 ersetzt den vollstreckbaren Titel; einer der Höhe nach festgestellten Wertersatzeinziehung bedarf es nicht. Für die Notveräußerung gelten im Übrigen die Vorschriften der Zivilprozessordnung über die Verwertung von Gegenständen sinngemäß.
 
-(5) Gegen die Notveräußerung und ihre Durchführung kann der Betroffene die Entscheidung des nach § 162 zuständigen Gerichts beantragen. Das Gericht, in dringenden Fällen der Vorsitzende, kann die Aussetzung der Veräußerung anordnen.
+(5) Gegen die Notveräußerung nach Absatz 2 Satz 1 und 2, ihre Durchführung sowie gegen die Ablehnung des Antrags auf Notveräußerung durch die Staatsanwaltschaft kann der Betroffene die Entscheidung des nach § 162 zuständigen Gerichts beantragen. Das Gericht, in dringenden Fällen der Vorsitzende, kann die Aussetzung der Notveräußerung anordnen. Gegen die Entscheidung des Gerichts nach Absatz 2 Satz 3 ist die sofortige Beschwerde statthaft.
 
 ## § 111q Beschlagnahme von Verkörperungen eines Inhalts und Vorrichtungen
 
@@ -1718,7 +1714,7 @@ Einsätze, bei denen entsprechend § 176e Absatz 5 oder § 184b Absatz 6 des Str
 
 (1) Ein Haftgrund besteht auch, wenn der Beschuldigte dringend verdächtig ist,
 - 1. eine Straftat nach den §§ 174, 174a, 176 bis 176d, 177, 178, 184b Absatz 2 oder nach § 238 Abs. 2 und 3 des Strafgesetzbuches oder
-- 2. wiederholt oder fortgesetzt eine die Rechtsordnung schwerwiegend beeinträchtigende Straftat nach den §§ 89a, 89c Absatz 1 bis 4, nach § 125a, nach den §§ 224 bis 227, nach den §§ 243, 244, 249 bis 255, 260, nach § 263, nach den §§ 306 bis 306c oder § 316a des Strafgesetzbuches oder nach § 29 Absatz 1 Satz 1 Nummer 1, 10 oder Abs. 3, § 29a Abs. 1, § 30 Abs. 1, § 30a Abs. 1 des Betäubungsmittelgesetzes oder nach einer in § 34 Absatz 3 Satz 2 Nummer 1, 3 oder Nummer 4 des Konsumcannabisgesetzes in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen oder nach § 34 Absatz 4 des Konsumcannabisgesetzes oder nach einer in § 25 Absatz 4 Satz 2 Nummer 1, 3 oder Nummer 4 des Medizinal-Cannabisgesetzes in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen oder nach § 25 Absatz 5 des Medizinal-Cannabisgesetzes oder nach § 4 Absatz 3 Nummer 1 Buchstabe a des Neue-psychoaktive-Stoffe-Gesetzes begangen zu haben, und bestimmte Tatsachen die Gefahr begründen, daß er vor rechtskräftiger Aburteilung weitere erhebliche Straftaten gleicher Art begehen oder die Straftat fortsetzen werde, die Haft zur Abwendung der drohenden Gefahr erforderlich und in den Fällen der Nummer 2 eine Freiheitsstrafe von mehr als einem Jahr zu erwarten ist. In die Beurteilung des dringenden Verdachts einer Tatbegehung im Sinne des Satzes 1 Nummer 2 sind auch solche Taten einzubeziehen, die Gegenstand anderer, auch rechtskräftig abgeschlossener, Verfahren sind oder waren.
+- 2. wiederholt oder fortgesetzt eine die Rechtsordnung schwerwiegend beeinträchtigende Straftat nach § 89a Absatz 1 bis 7, § 89c Absatz 1 sowie Absatz 3 und 4, wenn es sich um eine Tat nach Absatz 1 handelt, nach § 125a, nach den §§ 224 bis 227, nach den §§ 243, 244, 249 bis 255, 260, nach § 263, nach den §§ 306 bis 306c oder § 316a des Strafgesetzbuches oder nach § 29 Absatz 1 Satz 1 Nummer 1, 10 oder Abs. 3, § 29a Abs. 1, § 30 Abs. 1, § 30a Abs. 1 des Betäubungsmittelgesetzes oder nach einer in § 34 Absatz 3 Satz 2 Nummer 1, 3 oder Nummer 4 des Konsumcannabisgesetzes in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen oder nach § 34 Absatz 4 des Konsumcannabisgesetzes oder nach einer in § 25 Absatz 4 Satz 2 Nummer 1, 3 oder Nummer 4 des Medizinal-Cannabisgesetzes in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen oder nach § 25 Absatz 5 des Medizinal-Cannabisgesetzes oder nach § 4 Absatz 3 Nummer 1 Buchstabe a des Neue-psychoaktive-Stoffe-Gesetzes begangen zu haben, und bestimmte Tatsachen die Gefahr begründen, daß er vor rechtskräftiger Aburteilung weitere erhebliche Straftaten gleicher Art begehen oder die Straftat fortsetzen werde, die Haft zur Abwendung der drohenden Gefahr erforderlich und in den Fällen der Nummer 2 eine Freiheitsstrafe von mehr als einem Jahr zu erwarten ist. In die Beurteilung des dringenden Verdachts einer Tatbegehung im Sinne des Satzes 1 Nummer 2 sind auch solche Taten einzubeziehen, die Gegenstand anderer, auch rechtskräftig abgeschlossener, Verfahren sind oder waren.
 
 (2) Absatz 1 findet keine Anwendung, wenn die Voraussetzungen für den Erlaß eines Haftbefehls nach § 112 vorliegen und die Voraussetzungen für die Aussetzung des Vollzugs des Haftbefehls nach § 116 Abs. 1, 2 nicht gegeben sind.
 
@@ -2569,7 +2565,7 @@ Angeklagter der Beschuldigte oder Angeschuldigte, gegen den die Eröffnung des H
 
 ## § 160a Maßnahmen bei zeugnisverweigerungsberechtigten Berufsgeheimnisträgern
 
-(1) Eine Ermittlungsmaßnahme, die sich gegen eine in § 53 Absatz 1 Satz 1 Nummer 1, 2 oder Nummer 4 genannte Person, einen Rechtsanwalt oder einen Kammerrechtsbeistand richtet und voraussichtlich Erkenntnisse erbringen würde, über die diese das Zeugnis verweigern dürfte, ist unzulässig. Dennoch erlangte Erkenntnisse dürfen nicht verwendet werden. Aufzeichnungen hierüber sind unverzüglich zu löschen. Die Tatsache ihrer Erlangung und der Löschung der Aufzeichnungen ist aktenkundig zu machen.Die Sätze 2 bis 4 gelten entsprechend, wenn durch eine Ermittlungsmaßnahme, die sich nicht gegen eine in Satz 1 in Bezug genommene Person richtet, von dieser Person Erkenntnisse erlangt werden, über die sie das Zeugnis verweigern dürfte.
+(1) Eine Ermittlungsmaßnahme, die sich gegen eine in § 53 Absatz 1 Satz 1 Nummer 1, 2 oder Nummer 4 genannte Person, einen Rechtsanwalt oder einen Kammerrechtsbeistand richtet und voraussichtlich Erkenntnisse erbringen würde, über die diese das Zeugnis verweigern dürfte, ist unzulässig. Dennoch erlangte Erkenntnisse dürfen nicht verwendet werden. Aufzeichnungen hierüber sind unverzüglich zu löschen. Die Tatsache ihrer Erlangung und der Löschung der Aufzeichnungen ist aktenkundig zu machen. Die Sätze 2 bis 4 gelten entsprechend, wenn durch eine Ermittlungsmaßnahme, die sich nicht gegen eine in Satz 1 in Bezug genommene Person richtet, von dieser Person Erkenntnisse erlangt werden, über die sie das Zeugnis verweigern dürfte.
 
 (2) Soweit durch eine Ermittlungsmaßnahme eine in § 53 Abs. 1 Satz 1 Nr. 3 bis 3b oder Nr. 5 genannte Person betroffen wäre und dadurch voraussichtlich Erkenntnisse erlangt würden, über die diese Person das Zeugnis verweigern dürfte, ist dies im Rahmen der Prüfung der Verhältnismäßigkeit besonders zu berücksichtigen; betrifft das Verfahren keine Straftat von erheblicher Bedeutung, ist in der Regel nicht von einem Überwiegen des Strafverfolgungsinteresses auszugehen. Soweit geboten, ist die Maßnahme zu unterlassen oder, soweit dies nach der Art der Maßnahme möglich ist, zu beschränken. Für die Verwertung von Erkenntnissen zu Beweiszwecken gilt Satz 1 entsprechend. Die Sätze 1 bis 3 gelten nicht für Rechtsanwälte und Kammerrechtsbeistände.
 
@@ -3467,7 +3463,7 @@ Bei der Urteilsfällung ist zugleich von Amts wegen über die Fortdauer der Unte
 
 ## § 268c Belehrung bei Anordnung eines Fahrverbots
 
-Wird in dem Urteil ein Fahrverbot angeordnet, so belehrt der Vorsitzende den Angeklagten über den Beginn der Verbotsfrist (§ 44 Abs. 3 Satz 1 des Strafgesetzbuches). Die Belehrung wird im Anschluß an die Urteilsverkündung erteilt. Ergeht das Urteil in Abwesenheit des Angeklagten, so ist er schriftlich zu belehren.
+Wird in dem Urteil ein Fahrverbot angeordnet, so belehrt der Vorsitzende den Angeklagten in den Fällen des § 44 Absatz 3 Satz 1 und 2 des Strafgesetzbuches über den Beginn der Verbotsfrist. Die Belehrung wird im Anschluß an die Urteilsverkündung erteilt. Ergeht das Urteil in Abwesenheit des Angeklagten, so ist er schriftlich zu belehren.
 
 ## § 268d Belehrung bei vorbehaltener Sicherungsverwahrung
 
@@ -4931,7 +4927,7 @@ Vernichtung, Unbrauchbarmachung und Beseitigung eines gesetzwidrigen Zustandes s
 ## § 443 Vermögensbeschlagnahme
 
 (1) Das im Geltungsbereich dieses Gesetzes befindliche Vermögen oder einzelne Vermögensgegenstände eines Beschuldigten, gegen den wegen einer Straftat nach
-- 1. den §§ 81 bis 83 Abs. 1, § 89a oder § 89c Absatz 1 bis 4, den §§ 94 oder 96 Abs. 1, den §§ 97a oder 100, den §§ 129 oder 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches,
+- 1. den §§ 81 bis 83 Abs. 1, § 89a oder § 89c Absatz 1 bis 4 und 8, den §§ 94 oder 96 Abs. 1, den §§ 97a oder 100, den §§ 129 oder 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches,
 - 2. einer in § 330 Abs. 1 Satz 1 des Strafgesetzbuches in Bezug genommenen Vorschrift unter der Voraussetzung, daß der Beschuldigte verdächtig ist, vorsätzlich Leib oder Leben eines anderen oder fremde Sachen von bedeutendem Wert gefährdet zu haben, oder unter einer der in § 330 Abs. 1 Satz 2 Nr. 1 bis 3 des Strafgesetzbuches genannten Voraussetzungen oder nach § 330 Abs. 2, § 330a Abs. 1, 2 des Strafgesetzbuches,
 - 3. den §§ 51, 52 Abs. 1 Nr. 1, 2 Buchstabe c und d, Abs. 5, 6 des Waffengesetzes, den §§ 17 und 18 des Außenwirtschaftsgesetzes, wenn die Tat vorsätzlich begangen wird, oder nach § 19 Abs. 1 bis 3, § 20 Abs. 1 oder 2, jeweils auch in Verbindung mit § 21, oder § 22a Abs. 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,
 - 4. einer in § 29 Abs. 3 Satz 2 Nr. 1 des Betäubungsmittelgesetzes in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen oder einer Straftat nach den §§ 29a, 30 Abs. 1 Nr. 1, 2, 4, § 30a oder § 30b des Betäubungsmittelgesetzes,
@@ -5304,7 +5300,7 @@ Ist jemand durch verschiedene rechtskräftige Urteile zu Strafen verurteilt word
 
 (1) Ist ein Führerschein nach § 44 Abs. 2 Satz 2 und 3 des Strafgesetzbuches amtlich zu verwahren und wird er nicht freiwillig herausgegeben, so ist er zu beschlagnahmen.
 
-(2) Ausländische Führerscheine können zur Eintragung eines Vermerks über das Fahrverbot oder über die Entziehung der Fahrerlaubnis und die Sperre (§ 44 Abs. 2 Satz 4, § 69b Abs. 2 des Strafgesetzbuches) beschlagnahmt werden.
+(2) Ausländische Führerscheine können zur Eintragung eines Vermerks über das Fahrverbot oder über die Entziehung der Fahrerlaubnis und die Sperre (§ 44 Abs. 2 Satz 4, § 69b Absatz 2 Satz 2 des Strafgesetzbuches) beschlagnahmt werden.
 
 (3) Der Verurteilte hat, wenn der Führerschein bei ihm nicht vorgefunden wird, auf Antrag der Vollstreckungsbehörde bei dem Amtsgericht eine eidesstattliche Versicherung über den Verbleib abzugeben. § 883 Abs. 2 und 3 der Zivilprozeßordnung gilt entsprechend.
 
