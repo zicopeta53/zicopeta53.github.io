@@ -1,9 +1,9 @@
 # Strafgesetzbuch (StGB)
 
-Quelle: https://www.gesetze-im-internet.de/stgb/ (Archivkopie vom 2026-11-19, https://web.archive.org/web/20261119141018id_/https://www.gesetze-im-internet.de/stgb/xml.zip)  
-Abgerufen: 2026-12-01
+Quelle: https://www.gesetze-im-internet.de/stgb/  
+Abgerufen: 2027-01-01
 - Stand: Neugefasst durch Bek. v. 13.11.1998 I 3322;
-- Stand: zuletzt geändert durch Art. 1 G v. 20.3.2026 I Nr. 95
+- Stand: zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396
 
 ### Allgemeiner Teil
 
@@ -2766,7 +2766,7 @@ um die Bereitschaft anderer zu fördern oder zu wecken, eine solche Tat zu begeh
 - 3. das Opfer in die Gefahr einer schweren Gesundheitsschädigung bringt.
 
 (8) Auf Freiheitsstrafe nicht unter fünf Jahren ist zu erkennen, wenn der Täter
-- 1. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug verwendet oder
+- 1. bei einer Tat nach den Absätzen 1 bis 7 eine Waffe oder ein anderes gefährliches Werkzeug oder Mittel verwendet oder
 - 2. das Opfer
   - a) bei der Tat körperlich schwer misshandelt oder
   - b) durch die Tat in die Gefahr des Todes bringt.
@@ -3776,7 +3776,7 @@ Der Diebstahl und die Unterschlagung geringwertiger Sachen werden in den Fällen
 - 2. der Täter den Raub als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Raub oder Diebstahl verbunden hat, unter Mitwirkung eines anderen Bandenmitglieds begeht.
 
 (2) Auf Freiheitsstrafe nicht unter fünf Jahren ist zu erkennen, wenn der Täter oder ein anderer Beteiligter am Raub
-- 1. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug verwendet,
+- 1. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug oder Mittel verwendet,
 - 2. in den Fällen des Absatzes 1 Nr. 2 eine Waffe bei sich führt oder
 - 3. eine andere Person
   - a) bei der Tat körperlich schwer mißhandelt oder

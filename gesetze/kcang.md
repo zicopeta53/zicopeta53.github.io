@@ -1,9 +1,9 @@
 # Gesetz zum Umgang mit Konsumcannabis (KCanG)
 
-Quelle: https://www.gesetze-im-internet.de/kcang/ (Archivkopie vom 2026-11-19, https://web.archive.org/web/20261119135419id_/https://www.gesetze-im-internet.de/kcang/xml.zip)  
-Abgerufen: 2026-12-01
-- Stand: Geändert durch Art. 1 G v. 20.6.2024 I Nr. 207
-- Stand: Änderung durch Art. 12 Abs. 2 G v. 22.10.2026 I Nr. 318 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+Quelle: https://www.gesetze-im-internet.de/kcang/  
+Abgerufen: 2027-01-01
+- Stand: Zuletzt geändert durch Art. 12 Abs. 2 G v. 22.10.2026 I Nr. 318
+- Stand: Änderung durch Art. 3 G v. 21.12.2026 I Nr. 433 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ### Kapitel 1 – Allgemeine Vorschriften
 
@@ -534,15 +534,18 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zahl der An
 
 ## § 32 Anzeige des Anbaus von Nutzhanf
 
-(1) Der Anbau von Nutzhanf im Sinne von § 1 Nummer 9 Buchstabe b ist bis zum 1. Juli des Anbaujahres der Bundesanstalt für Landwirtschaft und Ernährung anzuzeigen.
+(1) Der Anbau von Nutzhanf im Sinne von § 1 Nummer 9 Buchstabe b ist bis zum 1. Juli des Anbaujahres der Bundesanstalt für Landwirtschaft und Ernährung anzuzeigen. Abweichend von Satz 1 ist eine Anzeige entbehrlich, sofern das Unternehmen der Landwirtschaft
+- 1. bereits einen Sammelantrag nach § 5 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes gestellt hat,
+- 2. in dem Sammelantrag nach Nummer 1 die Flächen bezeichnet hat, die für den Anbau von Nutzhanf genutzt werden, und
+- 3. für alle Flächen nach Nummer 2 Direktzahlungen beantragt hat.
 
-(2) Für die Anzeige nach Absatz 1 ist das von der Bundesanstalt für Landwirtschaft und Ernährung herausgegebene amtliche Formblatt oder elektronische Formular zu verwenden. Die Anzeige muss enthalten:
+(2) Für die Anzeige nach Absatz 1 Satz 1 ist das von der Bundesanstalt für Landwirtschaft und Ernährung herausgegebene amtliche Formblatt oder elektronische Formular zu verwenden. Die Anzeige muss enthalten:
 - 1. den Namen, den Vornamen und die Anschrift des Landwirtes oder der Landwirtin, bei juristischen Personen den Namen des Unternehmens der Landwirtschaft sowie den Namen des gesetzlichen Vertreters oder der gesetzlichen Vertreterin,
 - 2. die dem Landwirt, der Landwirtin oder dem Unternehmen der Landwirtschaft von der zuständigen Berufsgenossenschaft zugeteilte Mitglieds- oder Katasternummer,
 - 3. die Sorte des Nutzhanfs unter Beifügung der amtlichen Etiketten, soweit diese nicht im Rahmen der Regelungen über die Direktzahlungen der zuständigen Landesbehörde vorgelegt worden sind,
 - 4. die Aussaatfläche in Hektar und Ar unter Angabe der Flächenidentifikationsnummer; ist diese nicht vorhanden, können die Katasternummer oder sonstige die Aussaatfläche kennzeichnende Angaben, die von der Bundesanstalt für Landwirtschaft und Ernährung anerkannt worden sind, wie zum Beispiel Gemarkung, Flur und Flurstück, angegeben werden. Erfolgt die Aussaat von Nutzhanf nach dem 1. Juli des Anbaujahres, sind die amtlichen Etiketten nach Satz 1 Nummer 3 bis zum 1. September des Anbaujahres vorzulegen.
 
-(3) Die Bundesanstalt für Landwirtschaft und Ernährung hat eine von ihr abgezeichnete Ausfertigung der Anzeige unverzüglich nach der Abzeichnung der Ausfertigung der anzeigenden Person zu übersenden. Sie hat ferner eine Ausfertigung der Anzeige den zuständigen Polizeibehörden und Staatsanwaltschaften auf deren Ersuchen zu übersenden, wenn dies zur Verfolgung von Straftaten nach diesem Gesetz erforderlich ist. Liegen der Bundesanstalt für Landwirtschaft und Ernährung Anhaltspunkte dafür vor, dass der Anbau von Nutzhanf nicht den Anforderungen dieses Kapitels entspricht, so teilt sie dies der örtlich zuständigen Staatsanwaltschaft mit.
+(3) Die Bundesanstalt für Landwirtschaft und Ernährung hat eine von ihr abgezeichnete Ausfertigung der Anzeige unverzüglich nach der Abzeichnung der Ausfertigung der anzeigenden Person zu übersenden. Sie hat ferner den zuständigen Polizeibehörden und Staatsanwaltschaften auf deren Ersuchen eine Ausfertigung der Anzeige nach Absatz 1 Satz 1 oder die Angaben, die ihr von den Ländern nach § 27 Absatz 2 und 3 der GAPInVeKoS-Verordnung in Bezug auf Nutzhanf übersandt wurden, zur Verfügung zu stellen, wenn dies zur Verfolgung von Straftaten nach diesem Gesetz erforderlich ist. Liegen der Bundesanstalt für Landwirtschaft und Ernährung Anhaltspunkte dafür vor, dass der Anbau von Nutzhanf nicht den Anforderungen dieses Kapitels entspricht, so teilt sie dies der örtlich zuständigen Staatsanwaltschaft mit.
 
 ### Kapitel 6 – Zuständigkeiten
 
@@ -660,7 +663,7 @@ Das Gericht kann die Strafe nach § 49 Absatz 1 des Strafgesetzbuches mildern od
 - 34. entgegen § 26 Absatz 5 Satz 1 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt,
 - 35. entgegen § 29 Absatz 1 Satz 1 eine dort genannte Maßnahme nicht duldet,
 - 36. entgegen § 29 Absatz 2 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder
-- 37. entgegen § 32 Absatz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet.
+- 37. entgegen § 32 Absatz 1 Satz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1 bis 6, 8 bis 10, 12, 13, 13a, 15, 16, 18, 20 bis 24, 28, 29 und 31 mit einer Geldbuße bis zu dreißigtausend Euro und in den übrigen Fällen des Absatzes 1 mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 

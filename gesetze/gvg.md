@@ -1,11 +1,9 @@
 # Gerichtsverfassungsgesetz (GVG)
 
-Quelle: https://www.gesetze-im-internet.de/gvg/ (Archivkopie vom 2026-03-10, https://web.archive.org/web/20260310150356id_/https://www.gesetze-im-internet.de/gvg/xml.zip)  
-Abgerufen: 2026-09-27
+Quelle: https://www.gesetze-im-internet.de/gvg/  
+Abgerufen: 2027-01-01
 - Stand: Neugefasst durch Bek. v. 9.5.1975 I 1077;
-- Stand: zuletzt geändert durch Art. 1 G v. 8.12.2025 I Nr. 318
-- Stand: Mittelbare Änderung durch Art. 39 G v. 8.12.2025 I Nr. 319 ist berücksichtigt
-- Stand: Änderung durch Art. 4 G v. 9.1.2026 I Nr. 3 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- Stand: zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360
 
 ### Erster Titel – Gerichtsbarkeit
 
@@ -1048,8 +1046,9 @@ Die Oberlandesgerichte sind in bürgerlichen Rechtsstreitigkeiten im ersten Rech
 - 4. bei einem Angriff gegen Organe und Vertreter ausländischer Staaten (§ 102 des Strafgesetzbuches),
 - 5. bei einer Straftat gegen Verfassungsorgane in den Fällen der §§ 105, 106 des Strafgesetzbuches,
 - 6. bei einer Zuwiderhandlung gegen das Vereinigungsverbot des § 129a, auch in Verbindung mit § 129b Abs. 1, des Strafgesetzbuches,
-- 7. bei Nichtanzeige von Straftaten nach § 138 des Strafgesetzbuches, wenn die Nichtanzeige eine Straftat betrifft, die zur Zuständigkeit der Oberlandesgerichte gehört und
-- 8. bei Straftaten nach dem Völkerstrafgesetzbuch.
+- 7. bei Nichtanzeige von Straftaten nach § 138 des Strafgesetzbuches, wenn die Nichtanzeige eine Straftat betrifft, die zur Zuständigkeit der Oberlandesgerichte gehört,
+- 8. bei Straftaten nach dem Völkerstrafgesetzbuch und
+- 9. bei Straftaten nach § 87a des Strafgesetzbuches, wenn die in Auftrag gegebene Straftat zur Zuständigkeit der Oberlandesgerichte gehört.
 
 (2) Diese Oberlandesgerichte sind ferner für die Verhandlung und Entscheidung im ersten Rechtszug zuständig
 - 1. bei den in § 74a Abs. 1 bezeichneten Straftaten, wenn der Generalbundesanwalt wegen der besonderen Bedeutung des Falles nach § 74a Abs. 2 die Verfolgung übernimmt,
@@ -1262,6 +1261,12 @@ Bei jedem Gericht soll eine Staatsanwaltschaft bestehen.
 
 (2) Im Falle des Artikels 25 Absatz 6 der Verordnung (EU) 2017/1939 entscheidet der Generalbundesanwalt auf Antrag der betroffenen Staatsanwaltschaft oder der Europäischen Staatsanwaltschaft. Gegen die Entscheidung des Generalbundesanwalts kann die betroffene Staatsanwaltschaft oder die Europäische Staatsanwaltschaft Beschwerde beim Bundesgerichtshof erheben.
 
+## § 142c Vermögensabschöpfung und Vermögensverwaltung
+
+Die Staatsanwaltschaften der Länder nehmen die Aufgaben der folgenden Stellen wahr:
+- 1. der Vermögensabschöpfungsstellen nach den Artikeln 5 und 11 Absatz 3 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 und
+- 2. der Vermögensverwaltungsstellen nach Artikel 22 Absatz 2 Buchstabe a zweite Alternative, Buchstabe b und c der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024.
+
 ## § 143
 
 (1) Die örtliche Zuständigkeit der Staatsanwaltschaft bestimmt sich nach der örtlichen Zuständigkeit des Gerichts, bei dem die Staatsanwaltschaft besteht. Fehlt es im Geltungsbereich dieses Gesetzes an einem zuständigen Gericht oder ist dieses nicht ermittelt, ist die zuerst mit der Sache befasste Staatsanwaltschaft zuständig. Ergibt sich in den Fällen des Satzes 2 die Zuständigkeit eines Gerichts, ist das Verfahren an die nach Satz 1 zuständige Staatsanwaltschaft abzugeben, sobald alle notwendigen verfahrenssichernden Maßnahmen ergriffen worden sind und der Verfahrensstand eine geordnete Abgabe zulässt. Satz 3 gilt entsprechend, wenn die Zuständigkeit einer Staatsanwaltschaft entfallen ist und eine andere Staatsanwaltschaft zuständig geworden ist.
@@ -1270,7 +1275,7 @@ Bei jedem Gericht soll eine Staatsanwaltschaft bestehen.
 
 (3) Können die Staatsanwaltschaften verschiedener Länder sich nicht darüber einigen, welche von ihnen die Verfolgung zu übernehmen hat, so entscheidet der Generalbundesanwalt. Er entscheidet auf Antrag einer Staatsanwaltschaft auch, wenn die Staatsanwaltschaften verschiedener Länder sich nicht über die Verbindung zusammenhängender Strafsachen einigen.
 
-(4) Den Beamten einer Staatsanwaltschaft kann für die Bezirke mehrerer Land- oder Oberlandesgerichte die Zuständigkeit für die Verfolgung bestimmter Arten von Strafsachen, die Strafvollstreckung in diesen Sachen sowie die Bearbeitung von Rechtshilfeersuchen von Stellen außerhalb des räumlichen Geltungsbereichs dieses Gesetzes zugewiesen werden, sofern dies für eine sachdienliche Förderung oder schnellere Erledigung der Verfahren zweckmäßig ist; in diesen Fällen erstreckt sich die örtliche Zuständigkeit der Beamten der Staatsanwaltschaft in den ihnen zugewiesenen Sachen auf alle Gerichte der Bezirke, für die ihnen diese Sachen zugewiesen sind.
+(4) Den Beamten einer Staatsanwaltschaft kann für die Bezirke mehrerer Land- oder Oberlandesgerichte die Zuständigkeit für die Verfolgung bestimmter Arten von Strafsachen, die Strafvollstreckung in diesen Sachen, die Aufgaben der Vermögensabschöpfungsstellen nach § 142c Nummer 1 sowie die Bearbeitung von Rechtshilfeersuchen von Stellen außerhalb des räumlichen Geltungsbereichs dieses Gesetzes zugewiesen werden, sofern dies für eine sachdienliche Förderung oder schnellere Erledigung der Verfahren zweckmäßig ist; in diesen Fällen erstreckt sich die örtliche Zuständigkeit der Beamten der Staatsanwaltschaft in den ihnen zugewiesenen Sachen auf alle Gerichte der Bezirke, für die ihnen diese Sachen zugewiesen sind. Die Länder weisen die Zuständigkeit für die Aufgaben der Vermögensverwaltungsstellen nach § 142c Nummer 2 den Beamten einer Staatsanwaltschaft zu.
 
 (5) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung einer Staatsanwaltschaft für die Bezirke mehrerer Land- oder Oberlandesgerichte die Zuständigkeit für die Strafvollstreckung und die Vollstreckung von Maßregeln der Besserung und Sicherung ganz oder teilweise zuzuweisen, sofern dies für eine sachdienliche Förderung oder schnellere Erledigung der Vollstreckungsverfahren zweckmäßig ist. Die Landesregierungen können die Ermächtigung durch Rechtsverordnung den Landesjustizverwaltungen übertragen.
 
@@ -1436,7 +1441,7 @@ Die in einem deutschen Land bestehenden Vorschriften über die Mitteilung von Ak
 
 ## § 170
 
-(1) Verhandlungen, Erörterungen und Anhörungen in Familiensachen sowie in Angelegenheiten der freiwilligen Gerichtsbarkeit sind nicht öffentlich. Das Gericht kann die Öffentlichkeit zulassen, jedoch nicht gegen den Willen eines Beteiligten. In Betreuungs- und Unterbringungssachen ist auf Verlangen des Betroffenen einer Person seines Vertrauens die Anwesenheit zu gestatten.
+(1) Verhandlungen, Erörterungen und Anhörungen in Familiensachen sowie in Angelegenheiten der freiwilligen Gerichtsbarkeit sind nicht öffentlich. Das Gericht kann die Öffentlichkeit zulassen, jedoch nicht gegen den Willen eines Beteiligten. In Betreuungs- und Unterbringungssachen ist auf Verlangen des Betroffenen einer Person seines Vertrauens die Anwesenheit zu gestatten. In Gewaltschutzsachen soll das Gericht auf Verlangen des Antragstellers einer Person seines Vertrauens die Anwesenheit gestatten.
 
 (2) Das Rechtsbeschwerdegericht kann die Öffentlichkeit zulassen, soweit nicht das Interesse eines Beteiligten an der nicht öffentlichen Erörterung überwiegt.
 
@@ -1597,7 +1602,7 @@ Die Gerichtssprache ist deutsch. Das Recht der Sorben, in den Heimatkreisen der 
 
 (3) Der Beschuldigte kann auf eine schriftliche Übersetzung nur wirksam verzichten, wenn er zuvor über sein Recht auf eine schriftliche Übersetzung nach den Absätzen 1 und 2 und über die Folgen eines Verzichts auf eine schriftliche Übersetzung belehrt worden ist. Die Belehrung nach Satz 1 und der Verzicht des Beschuldigten sind zu dokumentieren.
 
-(4) Absatz 1 gilt entsprechend für Personen, die nach § 395 der Strafprozessordnung berechtigt sind, sich der öffentlichen Klage mit der Nebenklage anzuschließen.
+(4) Absatz 1 gilt entsprechend für Personen, die nach § 395 der Strafprozessordnung berechtigt sind, sich der öffentlichen Klage mit der Nebenklage anzuschließen. Für eine Person, der nach § 406g Absatz 3 der Strafprozessordnung ein psychosozialer Prozessbegleiter beigeordnet worden ist, gilt Absatz 1 entsprechend mit der Maßgabe, dass das Gericht einen Dolmetscher heranzieht, sofern sich die Person und der psychosoziale Prozessbegleiter nicht in einer beiden verständlichen Sprache verständigen können. Satz 2 gilt auch für die Verständigung mit einer hör- oder sprachbehinderten Person.
 
 ## § 188
 
